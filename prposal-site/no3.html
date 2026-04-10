@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Last Chance 😏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Last chance… 🥲</h1>
+    <p>You really want to say no? 😏</p>
+
+    <button onclick="location.href='yes.html'">Yes ❤️</button>
+    <button class="no-btn" onmouseover="moveButton()">No 💔</button>
+  </div>
+
+  <script>
+    function moveButton() {
+      const button = document.querySelector('.no-btn');
+
+      const x = Math.random() * (window.innerWidth - button.offsetWidth);
+      const y = Math.random() * (window.innerHeight - button.offsetHeight);
+
+      button.style.position = "absolute";
+      button.style.left = x + "px";
+      button.style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
